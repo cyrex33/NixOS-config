@@ -41,6 +41,8 @@
               enable = true;
               configName = "general (ALT11)";
               gameFilter = "null";
+              youtubeWs = "ws-disorder";
+              ipv6 = false;
             };
           }
         ];
