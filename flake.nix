@@ -21,9 +21,9 @@
       home-manager,
       zapret-discord-youtube,
     }@inputs:
-    let
-      pkgs = nixpkgs.legacyPackages.x86_64-linux;
-    in
+    #let
+      #pkgs = nixpkgs.legacyPackages.x86_64-linux;
+    #in
     {
       nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
@@ -42,7 +42,7 @@
               configName = "general (ALT11)";
               gameFilter = "null";
               youtubeWs = "ws-disorder";
-              ipv6 = false;
+              #ipv6 = false;
             };
           }
         ];
