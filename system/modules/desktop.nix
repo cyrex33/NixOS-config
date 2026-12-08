@@ -25,7 +25,7 @@
     extraPortals = [
       pkgs.xdg-desktop-portal-gtk
     ];
-    config.common.default = "gtk";
+    config.common.default = [ "gtk" ];
   };
 
   fonts.packages = with pkgs; [

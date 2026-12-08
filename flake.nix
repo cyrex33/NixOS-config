@@ -39,7 +39,7 @@
           {
             services.zapret-discord-youtube = {
               enable = true;
-              configName = "general(ALT11)";
+              configName = "general (ALT11)";
               gameFilter = "null";
             };
           }

@@ -11,6 +11,9 @@
     git
     alacritty
     capitaine-cursors
+    _7zz
+    equibop
+    prismlauncher
     lufus
     telegram-desktop
     qbittorrent
@@ -21,7 +24,6 @@
     mangohud
     easyeffects
     heroic
-    vesktop
     bibata-cursors
     protonplus
     curl
@@ -52,6 +54,18 @@
     "rofi/config.rasi".source = ./dotfiles/rofi/config.rasi;
     "rofi/winter.rasi".source = ./dotfiles/rofi/winter.rasi;
   };
+
+  services.flameshot = {
+    enable = true;
+    settings = {
+      General = {
+         useX11LegacyScreenshot = true;
+         captureActiveMonitor = true;
+         showStartupLaunchMessage = false;
+
+  };
+ };
+};
 
   programs.fish = {
     enable = true;

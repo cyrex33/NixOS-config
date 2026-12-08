@@ -7,7 +7,6 @@
     enable = true;
     capSysNice = true;
   };
-  programs.steam.gamescopeSession.enable = true;
 
     services.lact = {
     enable = true;

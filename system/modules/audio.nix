@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ ... }:
 
 {
   services.pulseaudio.enable = false;
@@ -10,6 +10,6 @@
     alsa.enable = true;
     alsa.support32Bit = true;
     pulse.enable = true;
-    extraLadspaPackages = [ pkgs.deepfilternet ];
+    #extraLadspaPackages = [ pkgs.deepfilternet ];
   };
 }

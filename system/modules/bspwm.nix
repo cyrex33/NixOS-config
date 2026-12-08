@@ -18,7 +18,7 @@
       xset -dpms
       xset s noblank
 
-      xsetroot -solid "#2E3440" &
+      #xsetroot -solid "#2E3440" &
 
       nvidia-settings --assign CurrentMetaMode="DP-4": 2560x1440_240 +0+0
 
